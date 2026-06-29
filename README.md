@@ -12,3 +12,19 @@ This project demonstrates backend engineering for AI applications, including sec
 Modern AI applications need more than calling an LLM API. They require reliable backend architecture, secure user access, efficient document retrieval, cost-aware caching, monitoring, and clean integration with multiple AI providers.
 
 This project is designed to showcase those skills in a realistic backend system.
+
+## Features
+
+- JWT-based authentication and protected APIs
+- Document upload and text extraction
+- Text chunking and embedding generation
+- Vector search using PostgreSQL and pgvector
+- Retrieval-augmented generation for document Q&A
+- Multi-provider LLM abstraction
+- Redis caching for repeated queries
+- Rate limiting for API protection
+- Background document processing
+- Structured logging and request tracing
+- Prometheus-style metrics
+- Docker Compose local development setup
+- Automated tests with pytest
