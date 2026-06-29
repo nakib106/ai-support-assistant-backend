@@ -1,2 +1,14 @@
 # ai-support-assistant-backend
 Production-style FastAPI backend for AI document Q&amp;A with RAG, JWT auth, PostgreSQL/pgvector, Redis caching, async processing, and monitoring.
+
+# AI Support Assistant Backend
+
+A production-style backend system for AI-powered document question answering and customer support.
+
+This project demonstrates backend engineering for AI applications, including secure authentication, document ingestion, retrieval-augmented generation, vector search, caching, asynchronous processing, observability, and automated testing.
+
+## Why this project?
+
+Modern AI applications need more than calling an LLM API. They require reliable backend architecture, secure user access, efficient document retrieval, cost-aware caching, monitoring, and clean integration with multiple AI providers.
+
+This project is designed to showcase those skills in a realistic backend system.
